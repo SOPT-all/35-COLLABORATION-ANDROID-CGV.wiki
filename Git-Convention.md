@@ -27,6 +27,11 @@
     - feature / fix 
     - ex) feature/#11-home-api-connect
 
+### 커밋 하기 `유형 #이슈번호: 설명`
+
+     - Feature #7: Create home ui component
+
+
 4. PR 올리기  `[유형/#번호] what`
 
     - ex) Issue #11에 대해서 완료한 경우 : `[Feature/#11] 홈뷰 api 연결`
