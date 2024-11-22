@@ -18,4 +18,9 @@
     - 재민: 폰트 세팅 완료, time view ui 구현 완료 (-> 코드리뷰 반영해야함, mvvm 구조 먼저 구현해보기)
     - 지원: 색상 세팅 완료, seats view ui 컴포넌트 구현 완료 (-> 코드리뷰 반영해야함, mvvm 구조 먼저 구현해보기)
     - 다음 주중으로 api 나오기 전까지 뷰 개발 완료를 목표로 구현!!
+     
+
+| 재민옵 파이팅 | 지원이 파이팅 |
+|---------|---------|
+| ![재민옵 파이팅](https://github.com/user-attachments/assets/21400e51-414f-4c04-8f84-cc57abfa65f2) | ![지원이 파이팅](https://github.com/user-attachments/assets/384b2d90-0d0e-4edf-8a49-d9e1ef5ae3d6) |
     
