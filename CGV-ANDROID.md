@@ -23,4 +23,13 @@
 | 재민옵 파이팅 | 지원이 파이팅 |
 |---------|---------|
 | ![재민옵 파이팅](https://github.com/user-attachments/assets/21400e51-414f-4c04-8f84-cc57abfa65f2) | ![지원이 파이팅](https://github.com/user-attachments/assets/384b2d90-0d0e-4edf-8a49-d9e1ef5ae3d6) |
+
+
+## 3차 회의 (11월 28일)
+
+
+    - 세영: 
+    - 재민: 
+    - 지원: seats view ui 구현 및 코드리뷰 반영 완료, api 연결 후 mvi 구조 적용 예정
     
+<img width="703" alt="image" src="https://github.com/user-attachments/assets/498b5a79-6630-4b4f-aa0c-9b549fbfed2f">
