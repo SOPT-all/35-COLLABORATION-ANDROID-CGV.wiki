@@ -29,7 +29,7 @@
 
 
     - 세영: 
-    - 재민: 
+    - 재민: time view ui 코드리뷰 반영 및 mvvm 구조 적용 완료, api 연결 후 mvi 구조 적용 예정
     - 지원: seats view ui 구현 및 코드리뷰 반영 완료, api 연결 후 mvi 구조 적용 예정
     
 <img width="703" alt="image" src="https://github.com/user-attachments/assets/498b5a79-6630-4b4f-aa0c-9b549fbfed2f">
