@@ -28,7 +28,7 @@
 ## 3차 회의 (11월 28일)
 
 
-    - 세영: 
+    - 세영: seats detail api 연결, 코드리뷰 하기
     - 재민: time view ui 코드리뷰 반영 및 mvvm 구조 적용 완료, api 연결 후 mvi 구조 적용 예정
     - 지원: seats view ui 구현 및 코드리뷰 반영 완료, api 연결 후 mvi 구조 적용 예정
     
